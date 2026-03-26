@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trip Planner </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <span class="header-icon">✈️</span>
+      <div>
+        <h1>Trip Planner </h1>
+        <p>Plan your perfect trip — all info in one place</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HOME PAGE -->
+    <div id="home-page">
+      <div class="page-title">
+        <h2>Select Your Destination</h2>
+        <p>Choose a place below to view complete travel information</p>
+      </div>
+      <div class="dest-grid" id="dest-grid"></div>
+    </div>
+
+    <!-- DETAIL PAGE -->
+    <div id="detail-page" class="hidden">
+      <button class="btn-back" onclick="goHome()">← Back to Destinations</button>
+
+      <div class="hero-banner" id="hero-banner">
+        <div class="hero-overlay">
+          <div>
+            <h2 id="dest-name"></h2>
+            <p id="dest-tagline"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tip-banner">
+        <span class="tip-icon">💡</span>
+        <div>
+          <strong>Travel Tip:</strong>
+          <span id="dest-tip"></span>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('hotels', this)">🏨 Hotels</button>
+        <button class="tab-btn" onclick="switchTab('food', this)">🍽️ Food</button>
+        <button class="tab-btn" onclick="switchTab('transport', this)">🚗 Transport</button>
+        <button class="tab-btn" onclick="switchTab('attractions', this)">📸 Attractions</button>
+      </div>
+
+      <!-- Hotels Tab -->
+      <div id="tab-hotels">
+        <h3 class="section-heading">🏨 Hotels &amp; Accommodation</h3>
+        <div class="info-grid" id="hotel-grid"></div>
+      </div>
+
+      <!-- Food Tab -->
+      <div id="tab-food" class="hidden">
+        <h3 class="section-heading">🍽️ Food &amp; Restaurants</h3>
+        <div class="info-grid" id="food-grid"></div>
+      </div>
+
+      <!-- Transport Tab -->
+      <div id="tab-transport" class="hidden">
+        <h3 class="section-heading">🚗 Transportation Options</h3>
+        <div class="transport-list" id="transport-list"></div>
+      </div>
+
+      <!-- Attractions Tab -->
+      <div id="tab-attractions" class="hidden">
+        <h3 class="section-heading">📸 Tourist Attractions</h3>
+        <div class="info-grid" id="attractions-grid"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>Trip Planner System — Mini Project by <strong>Priyanshu Vishwakarma</strong></div>
+    <div class="sub">Built with HTML, CSS &amp; JavaScript</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
